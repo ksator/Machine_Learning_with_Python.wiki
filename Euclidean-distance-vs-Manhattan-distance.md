@@ -1,4 +1,4 @@
-![distance1.png](#https://github.com/ksator/Machine_Learning_with_Python/blob/master/resources/distance1.png)
+![distance1.png](##https://github.com/ksator/Machine_Learning_with_Python/blob/master/resources/distance1.png)  
 
 In green: Euclidean distance between X and Y. This is the shortest path between X and Y. crow flies.  
 
