@@ -1,6 +1,4 @@
-# About the Python libraries used in this repo
-
-we will use the following libraries    
+I am using the following Python libraries in this repo   
 
 ## scikit-learn 
 
