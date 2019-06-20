@@ -1,1 +1,11 @@
-Welcome to the Machine_Learning_with_Python wiki!
+Welcome to the wiki!
+
+- [What to find in this repository](https://github.com/ksator/Machine_Learning_with_Python/wiki/What-to-find-in-this-repository)
+- [About the Python libraries used in this repo](https://github.com/ksator/Machine_Learning_with_Python/wiki/About-the-Python-libraries-used-in-this-repo)  
+- [Euclidean distance vs Manhattan distance](https://github.com/ksator/Machine_Learning_with_Python/wiki/Euclidean-distance-vs-Manhattan-distance)  
+- [machine learning introduction](https://github.com/ksator/Machine_Learning_with_Python/wiki/machine-learning-introduction)  
+- [Introduction to arrays using numpy](https://github.com/ksator/Machine_Learning_with_Python/wiki/Introduction-to-arrays-using-numpy)  
+- [visualize a dataset using seaborn](https://github.com/ksator/Machine_Learning_with_Python/wiki/visualize-a-dataset-using-seaborn)  
+- [manipulate dataset with pandas](https://github.com/ksator/Machine_Learning_with_Python/wiki/manipulate-dataset-with-pandas)  
+- [iris flowers classification](https://github.com/ksator/Machine_Learning_with_Python/wiki/iris-flowers-classification)
+- [Remove irrelevant features to reduce overfitting](https://github.com/ksator/Machine_Learning_with_Python/wiki/Remove-irrelevant-features-to-reduce-overfitting)  
