@@ -18,7 +18,9 @@ Here's how you can use the class `RFE` in order to find out the combination of i
 We will use this basic example [recursive_feature_elimination.py](recursive_feature_elimination.py)  
 
 Load LinearSVC class from Scikit Learn library  
-LinearSVC performs classification. LinearSVC is similar to SVC with parameter kernel='linear'. LinearSVC finds the linear separator that maximizes the distance between itself and the closest/nearest data point point  
+LinearSVC performs classification.  
+LinearSVC is similar to SVC with parameter kernel='linear'.  
+LinearSVC finds the linear separator that maximizes the distance between itself and the closest/nearest data point point  
 ```
 >>> from sklearn.svm import LinearSVC
 ```
