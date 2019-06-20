@@ -19,7 +19,6 @@
     - [DBSCAN](#dbscan)
     - [k-means clustering](#k-means-clustering)
 
-
 ## machine learning introduction
 
 The file [machine_learning_101.pdf](https://github.com/ksator/Machine_Learning_with_Python/blob/master/machine_learning_101.pdf) helps peoples with no machine learning background to better understand machine learning basics 
@@ -258,7 +257,8 @@ The objective is to minimize the variance within each cluster.
 Clusters are well separated from each other.  
 It maximizes the average inter-cluster distance.  
 
+The file [kmeans.xlsx](https://github.com/ksator/Machine_Learning_with_Python/blob/master/kmeans.xlsx) computes one iteration of k-means with k=2  
+
 k-means clusters tend to be of the same size. size refers to the area. size doesnt refer to the number od elements. Two clusters of the same area do not have to have the same number of elements (except if your data set has the same density)    
 ![kmeans_mouse.png](https://github.com/ksator/Machine_Learning_with_Python/blob/master/resources/kmeans_mouse.png)  
 The tendency of k-means to produce equal-sized clusters leads to bad results here 
-
