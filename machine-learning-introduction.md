@@ -1,3 +1,27 @@
+- [machine learning introduction](#machine-learning-introduction)  
+  - [Supervised learning](#supervised-learning)  
+  - [labeled dataset examples](#labeled-dataset-examples)  
+  - [Unsupervised learning](#unsupervised-learning)  
+  - [Clustering](#clustering)  
+  - [Classification](#classification)  
+  - [machine learning model](#machine-learning-model)  
+  - [k-Fold Cross-Validation](#k-fold-cross-validation)  
+  - [Signal vs Noise](#signal-vs-noise)  
+  - [Model fitting](#model-fitting)  
+  - [Overfitting](#overfitting)  
+  - [How to Detect Overfitting](#how-to-detect-overfitting)  
+  - [k-Fold Cross-Validation and overfitting](#k-fold-cross-validation-and-overfitting)  
+  - [How to Prevent Overfitting](#how-to-prevent-overfitting)  
+  - [machine learning algorithms](#machine-learning-algorithms)
+    - [LinearSVC](#linearsvc)
+    - [Support vector classifier](#support-vector-classifier)
+    - [k-nearest neighbors](#k-nearest-neighbors)
+    - [DBSCAN](#dbscan)
+    - [k-means clustering](#k-means-clustering)
+
+
+## machine learning introduction
+
 The file [machine_learning_101.pdf](https://github.com/ksator/Machine_Learning_with_Python/blob/master/machine_learning_101.pdf) helps peoples with no machine learning background to better understand machine learning basics 
 
 ## What is machine learning
