@@ -15,7 +15,7 @@ You just need to import RFE from sklearn.feature_selection and indicate which cl
 
 Here's how you can use the class `RFE` in order to find out the combination of important features.  
 
-We will use this basic example [recursive_feature_elimination.py](recursive_feature_elimination.py)  
+We will use this basic example [recursive_feature_elimination.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/recursive_feature_elimination.py)  
 
 Load LinearSVC class from Scikit Learn library  
 LinearSVC performs classification.  
@@ -44,7 +44,9 @@ instanciate the LinearSVC class
 ```
 >>> svm = LinearSVC(max_iter=5000)
 ```
-instanciate the RFE class. select the number of features to keep (3 in that example). select the classifier model to use
+instanciate the RFE class.  
+select the number of features to keep (3 in that example).  
+select the classifier model to use
 ```
 >>> rfe = RFE(svm, 3)
 ```
@@ -59,4 +61,5 @@ print summaries for the selection of attributes
 >>> print(rfe.ranking_)
 [2 1 1 1]
 ```
-So, sepal length is not selected. The 3 selected features are sepal width, petal length, petal width.  
+So, sepal length is not selected.  
+The 3 selected features are sepal width, petal length, petal width.  
