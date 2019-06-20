@@ -2,6 +2,12 @@
 
 To prevent overfitting, improve the data by removing irrelevant features. 
 
+Not all features contribute to the prediction. Removing features of low importance can improve accuracy, and reduce overfitting. Training time can also be reduced.  
+Imagine a dataset with 300 columns and only 250 rows. That is a lot of features for only very few training samples. So, instead of using all features, it’s better to use only the most important ones. This will make the training process faster. It can help to prevent overfitting because the model doesn’t need to use all the features.  
+So, rank the features and elimate the less importantes ones.  
+
+The python library scikit-learn provides a `feature selection` module which helps identify the most relevant features of a dataset.
+
 ## Recursive Feature Elimination
 
 The class `RFE` (Recursive Feature Elimination) from the `feature selection` module from the python library scikit-learn recursively removes features.  
