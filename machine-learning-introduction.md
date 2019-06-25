@@ -13,12 +13,6 @@
   - [How to Detect Overfitting](#how-to-detect-overfitting)  
   - [k-Fold Cross-Validation and overfitting](#k-fold-cross-validation-and-overfitting)  
   - [How to Prevent Overfitting](#how-to-prevent-overfitting)  
-  - [machine learning algorithms](#machine-learning-algorithms)
-    - [LinearSVC](#linearsvc)
-    - [Support vector classifier](#support-vector-classifier)
-    - [k-nearest neighbors](#k-nearest-neighbors)
-    - [DBSCAN](#dbscan)
-    - [k-means clustering](#k-means-clustering)
 
 ## machine learning introduction
 
