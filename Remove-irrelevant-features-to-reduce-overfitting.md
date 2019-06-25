@@ -1,5 +1,3 @@
-# Remove irrelevant features to reduce overfitting 
-
 To prevent overfitting, improve the data by removing irrelevant features. 
 
 Not all features contribute to the prediction. Removing features of low importance can improve accuracy, and reduce overfitting. Training time can also be reduced.  
