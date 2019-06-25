@@ -7,7 +7,6 @@
     - [split randomly the data set into a train and a test subset](#split-randomly-the-data-set-into-a-train-and-a-test-subset)
     - [Fit the model](#fit-the-model)
     - [Evaluate the trained model performance](#evaluate-the-trained-model-performance)
-    - [Use k-Fold Cross-Validation to better evaluate the trained model performance](#use-k-Fold-cross-validation-to-better-evaluate-the-trained-model-performance)
   - [Use the model with unseen data and make predictions](#use-the-model-with-unseen-data-and-make-predictions)  
 
 # iris flowers classification
@@ -16,7 +15,7 @@ The demo is about iris flowers classification.
 
 We will load a labeled dataset, examine the dataset, use a supervised classification algorithm, train it, evaluate the performance of the trained model, and use the trained model to make predictions.
 
-We will use this example [accuracy_of_SVC.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/accuracy_of_SVC.py) and this example [k_fold_cross_validation.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/k_fold_cross_validation.py)  
+We will use this example [accuracy_of_SVC.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/accuracy_of_SVC.py)  
 
 ##  iris flowers data set  
 
