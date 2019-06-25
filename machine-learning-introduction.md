@@ -4,6 +4,7 @@
   - [Unsupervised learning](#unsupervised-learning)  
   - [Clustering](#clustering)  
   - [Classification](#classification)  
+  - [regression](#regression)  
   - [machine learning model](#machine-learning-model)  
   - [k-Fold Cross-Validation](#k-fold-cross-validation)  
   - [Signal vs Noise](#signal-vs-noise)  
@@ -77,6 +78,12 @@ The machine learning algorithm learns on a labeled dataset
 We know the labels from the training set  
 
 KNN (k-nearest neighbors) and Support vector classifier (SVC) are supervised learning algorithms for classification.    
+
+## regression
+
+regression is used to predict a continuous value (numbers) from input features.  
+As example, to predict prices of a house given the features of house like size, number of bedrooms, number of bathrooms ...  
+It uses is a supervised learning (like classification)  
 
 ## machine learning model
 
