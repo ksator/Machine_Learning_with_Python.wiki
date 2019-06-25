@@ -572,7 +572,7 @@ and
 
 ### Use k-Fold Cross-Validation to better evaluate the trained model performance 
 
-we will use this example [k_fold_cross_validation.py](k_fold_cross_validation.py)  
+we will use this example [k_fold_cross_validation.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/k_fold_cross_validation.py)    
 ```
 >>> from sklearn.model_selection import cross_val_score
 >>> from sklearn import datasets
