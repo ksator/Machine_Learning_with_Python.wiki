@@ -2,7 +2,6 @@
   - [iris flowers data set](#iris-flowers-data-set)  
   - [Load the dataset](#load-the-dataset)
   - [Examine the dataset](#examine-the-dataset)
-  - [Graph the data set using matplotlib](#graph-the-data-set-using-matplotlib)  
   - [Select an algorithm](#select-an-algorithm)
   - [measure the performance of prediction](#measure-the-performance-of-prediction)
     - [split randomly the data set into a train and a test subset](#split-randomly-the-data-set-into-a-train-and-a-test-subset)
