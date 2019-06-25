@@ -9,5 +9,5 @@ Welcome to the wiki!
 - [manipulate dataset with pandas](https://github.com/ksator/Machine_Learning_with_Python/wiki/manipulate-dataset-with-pandas)  
 - [classification using SVC (Support vector classifier)](https://github.com/ksator/Machine_Learning_with_Python/wiki/classification-using-SVC-(Support-vector-classifier))   
 - [Graph a dataset using matplotlib](https://github.com/ksator/Machine_Learning_with_Python/wiki/Graph-a-dataset-using-matplotlib)  
-- [Use k-Fold Cross Validation to evaluate the performance of the trained model](https://github.com/ksator/Machine_Learning_with_Python/wiki/Use-k-Fold-Cross-Validation-to-evaluate-the-performance-of-the-trained-model)  
+- [Use k-Fold Cross Validation to evaluate the performance of a trained model](https://github.com/ksator/Machine_Learning_with_Python/wiki/Use-k-Fold-Cross-Validation-to-evaluate-the-performance-of-a-trained-model)  
 - [Remove irrelevant features to reduce overfitting](https://github.com/ksator/Machine_Learning_with_Python/wiki/Remove-irrelevant-features-to-reduce-overfitting)  
