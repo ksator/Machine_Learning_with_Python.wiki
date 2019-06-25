@@ -599,8 +599,12 @@ the model can be used to predict iris species on unseen data
 ```
 >>> import numpy as np
 >>> new_iris_flowers_observation =  np.array([[4.9, 3.1 , 1.4, 0.3], [4.7, 3.3, 1.4, 0.2], [6.3, 2.6, 5. , 1.8], [6.3, 3.4, 5.4, 2.2]])
->>> 
->>> y_pred = clf.predict(tr)
+>>> new_iris_flowers_observation
+array([[4.9, 3.1, 1.4, 0.3],
+       [4.7, 3.3, 1.4, 0.2],
+       [6.3, 2.6, 5. , 1.8],
+       [6.3, 3.4, 5.4, 2.2]])
+>>> y_pred = clf.predict(new_iris_flowers_observation)
 >>> y_pred
 array([0, 0, 2, 2])
 >>> 
