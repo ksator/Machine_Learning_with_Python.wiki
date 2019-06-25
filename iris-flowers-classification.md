@@ -2,7 +2,7 @@
   - [iris flowers data set](#iris-flowers-data-set)  
   - [Load the dataset](#load-the-dataset)
   - [Examine the dataset](#examine-the-dataset)
-  - [Graph the data set](#graph-the-data-set)
+  - [Graph the data set using matplotlib](#graph-the-data-set-using-matplotlib)  
   - [Select an algorithm](#select-an-algorithm)
   - [measure the performance of prediction](#measure-the-performance-of-prediction)
     - [split randomly the data set into a train and a test subset](#split-randomly-the-data-set-into-a-train-and-a-test-subset)
@@ -267,8 +267,7 @@ Let’s say you are interested in the samples 10, 25, and 50
 array([0, 0, 1])
 ```
 
-
-## Graph the data set 
+## Graph the data set using matplotlib 
 
 Lets use the matplotlib python library to plot the data set  
 ```
