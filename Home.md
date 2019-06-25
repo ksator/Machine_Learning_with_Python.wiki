@@ -7,6 +7,6 @@ Welcome to the wiki!
 - [Introduction to arrays using numpy](https://github.com/ksator/Machine_Learning_with_Python/wiki/Introduction-to-arrays-using-numpy)  
 - [visualize a dataset using seaborn](https://github.com/ksator/Machine_Learning_with_Python/wiki/visualize-a-dataset-using-seaborn)  
 - [manipulate dataset with pandas](https://github.com/ksator/Machine_Learning_with_Python/wiki/manipulate-dataset-with-pandas)  
-- [iris flowers classification](https://github.com/ksator/Machine_Learning_with_Python/wiki/iris-flowers-classification)
+- [classification using SVC (Support vector classifier)](https://github.com/ksator/Machine_Learning_with_Python/wiki/classification-using-SVC-(Support-vector-classifier))   
 - [Graph a data set using matplotlib](https://github.com/ksator/Machine_Learning_with_Python/wiki/Graph-a-data-set-using-matplotlib)  
 - [Remove irrelevant features to reduce overfitting](https://github.com/ksator/Machine_Learning_with_Python/wiki/Remove-irrelevant-features-to-reduce-overfitting)  
