@@ -13,7 +13,13 @@
 
 The demo is about iris flowers classification.  
 
-We will load a labeled dataset, examine the dataset, use a supervised classification algorithm, train it, evaluate the performance of the trained model, and use the trained model to make predictions.
+We will 
+- load a labeled dataset
+- examine the dataset
+- use a supervised classification algorithm
+- train it
+- evaluate the performance of the trained model
+- use the trained model to make predictions
 
 We will use this example [accuracy_of_SVC.py](https://github.com/ksator/Machine_Learning_with_Python/blob/master/accuracy_of_SVC.py)  
 
