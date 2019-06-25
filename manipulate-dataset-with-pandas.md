@@ -48,7 +48,7 @@ Name: leg, dtype: int64
 >>> bear_family_df["leg"].values
 array([100,  50, 110])
 ```
-Let's now access dad bear: first by his position (2), then by his name "dad"
+Let's now access dad bear by his position (2)
 ```
 >>> bear_family_df.iloc[2]
 leg      110.0
@@ -56,6 +56,9 @@ hair       6.0
 tail      22.0
 belly     80.0
 Name: dad, dtype: float64
+```
+Let's now access dad bear by his name
+```
 >>> bear_family_df.loc["dad"]
 leg      110.0
 hair       6.0
