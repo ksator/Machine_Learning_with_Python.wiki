@@ -1,9 +1,8 @@
-- [machine learning algorithms](#machine-learning-algorithms)
-  - [LinearSVC](#linearsvc)
-  - [Support vector classifier](#support-vector-classifier)
-  - [k-nearest neighbors](#k-nearest-neighbors)
-  - [DBSCAN](#dbscan)
-  - [k-means clustering](#k-means-clustering)
+- [LinearSVC](#linearsvc)
+- [Support vector classifier](#support-vector-classifier)
+- [k-nearest neighbors](#k-nearest-neighbors)
+- [DBSCAN](#dbscan)
+- [k-means clustering](#k-means-clustering)
 
 ### LinearSVC
 
