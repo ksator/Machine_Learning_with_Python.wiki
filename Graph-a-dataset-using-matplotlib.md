@@ -18,12 +18,12 @@ Dimensionality: 4
 
 Lets use the matplotlib python library to plot the data set  
 ```
-from sklearn.datasets import load_iris
-import matplotlib.pyplot as plt
+>>> from sklearn.datasets import load_iris
+>>> import matplotlib.pyplot as plt
 ```
 load the data set
 ```
-iris=load_iris()
+>>> iris=load_iris()
 ```
 
 Examine the dataset  
@@ -59,7 +59,17 @@ array([[5.1, 3.5, 1.4, 0.2],
 >>> iris.target[0:3]
 array([0, 0, 0])
 ```
+extract first column (sepal length) from the array 
+```
+>>> iris.data[:,[0]]
+```
 first column (sepal length) of the first 3 data points 
+```
+>>> iris.data[0:3,[0]]
+array([[5.1],
+       [4.9],
+       [4.7]])
+```
 ```
 >>> iris.data[:,[0]][0:3]
 array([[5.1],
@@ -67,15 +77,13 @@ array([[5.1],
        [4.7]])
 ```
 
+
 Graph the sepal length 
 ```
-# extract column 1 from the array 
-# iris.data[:,[0]]
-
-plt.plot(iris.data[:,[0]])
-plt.title('iris')  
-plt.ylabel('sepal length (cm)')
-plt.show(block=False)
+>>> plt.plot(iris.data[:,[0]])
+>>> plt.title('iris')  
+>>> plt.ylabel('sepal length (cm)')
+>>> plt.show(block=False)
 ```
 ![iris sepal length](https://github.com/ksator/Machine_Learning_with_Python/blob/master/resources/sepal_length.png)  
 
