@@ -1,6 +1,7 @@
 - [examples of features using non numerical labels](https://github.com/ksator/Machine_Learning_with_Python/wiki/transform-non-numerical-labels-to-numerical-labels#examples-of-features-using-non-numerical-labels
 ) 
 - [converts non-numerical labels to numerical labels with LabelEncoder](https://github.com/ksator/Machine_Learning_with_Python/wiki/transform-non-numerical-labels-to-numerical-labels#converts-non-numerical-labels-to-numerical-labels-with-labelencoder)   
+- [split a column into multiple columns with onehotencoder](https://github.com/ksator/Machine_Learning_with_Python/wiki/transform-non-numerical-labels-to-numerical-labels#split-a-column-into-multiple-columns-with-onehotencoder)
 
 ## examples of features using non numerical labels 
 read the titanic dataset
