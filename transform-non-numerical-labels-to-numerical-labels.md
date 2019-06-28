@@ -1,6 +1,6 @@
 - [examples of features using non numerical labels](https://github.com/ksator/Machine_Learning_with_Python/wiki/transform-non-numerical-labels-to-numerical-labels#examples-of-features-using-non-numerical-labels
 ) 
-- [converts non-numerical labels to numerical labels with LabelEncoder]() 
+- [converts non-numerical labels to numerical labels with LabelEncoder](https://github.com/ksator/Machine_Learning_with_Python/wiki/transform-non-numerical-labels-to-numerical-labels#converts-non-numerical-labels-to-numerical-labels-with-labelencoder)   
 
 ## examples of features using non numerical labels 
 read the titanic dataset
