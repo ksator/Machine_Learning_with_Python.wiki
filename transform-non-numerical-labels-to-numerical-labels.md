@@ -1,3 +1,6 @@
+- examples of features using non numerical labels 
+- converts non-numerical labels to numerical labels with LabelEncoder 
+
 ## examples of features using non numerical labels 
 read the titanic dataset
 ```
@@ -50,7 +53,7 @@ select select all columns having bool datatype
 2       False   True
 ```
 
-## LabelEncoder
+## converts non-numerical labels to numerical labels with LabelEncoder 
 LabelEncoder is an encoder available in the SciKit python library.  
 It converts non-numerical labels (text) to numerical labels (integers), which machine learning algorithms can better understand.  
 It encodes labels with value between 0 and N-1.  
