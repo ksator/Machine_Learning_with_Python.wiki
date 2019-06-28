@@ -1,3 +1,55 @@
+## examples of features using non numerical labels 
+read the titanic dataset
+```
+>>> import pandas as pd 
+>>> df = pd.read_csv("titanic.csv") 
+```
+see all the data types  
+sex, embarked, class, who, deck , embark_town and alive use strings (object datatype)
+```
+>>> df.dtypes
+survived         int64
+pclass           int64
+sex             object
+age            float64
+sibsp            int64
+parch            int64
+fare           float64
+embarked        object
+class           object
+who             object
+adult_male        bool
+deck            object
+embark_town     object
+alive           object
+alone             bool
+dtype: object
+```
+select all columns except the ones having string datatype  
+```
+>>> df.select_dtypes(exclude ='object').head(3) 
+   survived  pclass   age  sibsp  parch     fare  adult_male  alone
+0         0       3  22.0      1      0   7.2500        True  False
+1         1       1  38.0      1      0  71.2833       False  False
+2         1       3  26.0      0      0   7.9250       False   True
+```
+select select all columns having string datatype 
+```
+>>> df.select_dtypes(include ='object').head(3) 
+      sex embarked  class    who deck  embark_town alive
+0    male        S  Third    man  NaN  Southampton    no
+1  female        C  First  woman    C    Cherbourg   yes
+2  female        S  Third  woman  NaN  Southampton   yes
+```
+select select all columns having bool datatype   
+```
+>>> df.select_dtypes(include ='bool').head(3) 
+   adult_male  alone
+0        True  False
+1       False  False
+2       False   True
+```
+
 ## LabelEncoder
 LabelEncoder is an encoder available in the SciKit python library.  
 It converts non-numerical labels (text) to numerical labels (integers), which machine learning algorithms can better understand.  
