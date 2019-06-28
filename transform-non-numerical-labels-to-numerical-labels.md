@@ -7,6 +7,10 @@ read the titanic dataset
 ```
 >>> import pandas as pd 
 >>> df = pd.read_csv("titanic.csv") 
+>>> df.shape
+(891, 15)
+>>> df.columns
+Index(['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'fare','embarked', 'class', 'who', 'adult_male', 'deck', 'embark_town', 'alive', 'alone'], dtype='object')
 ```
 see all the data types  
 sex, embarked, class, who, deck , embark_town and alive use strings (object datatype)
