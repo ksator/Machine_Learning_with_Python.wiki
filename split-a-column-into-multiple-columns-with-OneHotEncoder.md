@@ -1,5 +1,4 @@
-suppose you have a 'country' feature which can takes the values Germany, France, and Spain.  
-OneHotEncoder splits the feature `country` into 3 features (Germany, France, and Spain) which are all binary (0 or 1)  
+suppose you have a `country` feature which can takes the values Germany, France, and Spain.  
 
 let's consider the following data:  
 ```
@@ -21,8 +20,15 @@ The 3 countries are replaced by the numbers 0, 1, and 2.
 3       0 
 4       1
 ```
+The problem with LabelEncoder is that there are different numbers in the same column.  
+So the algorithm might conclude Spain (2) > Germany (1) > France (0) ...  
+Also if your algorithm internally calculates the average, let's say for Spain (2) and France (0) it will get (2 + 0)/2=1 this would mean the average of Spain (2) and France (0) is Germany (1) ...  
+
+To overcome this problem, we use OneHotEncoder instead of LabelEncoder.  
 
 OneHotEncoder takes a column and split it into multiple columns  
+OneHotEncoder splits the feature `country` into 3 features (Germany, France, and Spain) which are all binary (0 or 1)  
+
 We have 3 columns (one per country) with 1s and 0s
 
 ```
