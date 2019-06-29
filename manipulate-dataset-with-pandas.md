@@ -13,7 +13,7 @@ Pandas is a python library for data manipulation
 >>> type(bear_family)
 <class 'list'>
 ```
-use the DataFrame class
+instanciate the DataFrame class
 ```
 >>> bear_family_df = pd.DataFrame(bear_family)
 >>> type(bear_family_df)
@@ -74,8 +74,7 @@ baby    False
 dad      True
 Name: leg, dtype: bool
 ```
-filter lines  
-select the bears that have a belly size of 80
+filter lines. select the bears that have a belly size of 80
 ```
 >>> mask = bear_family_df["belly"] == 80
 >>> bears_80 = bear_family_df[mask]
