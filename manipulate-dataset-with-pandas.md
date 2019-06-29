@@ -157,6 +157,8 @@ load the titanic dataset
 ```
 >>> import seaborn as sns
 >>> titanic = sns.load_dataset('titanic')
+>>> type(titanic)
+<class 'pandas.core.frame.DataFrame'>
 ```
 displays the first elements of the DataFrame
 ```
