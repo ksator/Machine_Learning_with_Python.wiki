@@ -260,6 +260,7 @@ Name: age, dtype: float64
 ```
 use the fillna method to replace  NaN  with other values  
 This returns a DataFrame where all  NaN  in the age column have been replaced by 0.  
+Note: The dataset will not change. To change it you should run `titanic['age'] = titanic.fillna(value={'age': 0}).age`  
 ```
 >>> titanic.fillna(value={"age": 0}).age.head(10)
 0    22.0
@@ -274,10 +275,11 @@ This returns a DataFrame where all  NaN  in the age column have been replaced by
 9    14.0
 Name: age, dtype: float64
 ```
-Note: The dataset did not change. To change the dataset you should run `titanic['age'] = titanic.fillna(value={'age': 0}).age`  
 
 use the fillna method to replace  NaN  with other values  
-This returns a DataFrame where all  NaN  in the age column have been replaced with the previous values 
+This returns a DataFrame where all  NaN  in the age column have been replaced with the previous values  
+Note: The dataset will not change. To change it you should run `titanic['age'] = titanic.fillna(method="pad").age  `  
+
 ```
 >>> titanic.fillna(method="pad").age.head(10)
 0    22.0
@@ -292,8 +294,6 @@ This returns a DataFrame where all  NaN  in the age column have been replaced wi
 9    14.0
 Name: age, dtype: float64
 ```
-Note: The dataset did not change. To change the dataset you should run `titanic['age'] = titanic.fillna(method="pad").age  `  
-
 use the dropna method to delete columns or rows/lines that contain NaN    
 By default, it deletes the lines that contain NaN  
 ```
