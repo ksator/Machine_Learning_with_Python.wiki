@@ -330,6 +330,7 @@ Name: age, dtype: float64
 54         0       1    male  65.0      0      1   61.9792        C   First    man        True    B    Cherbourg    no  False
 ```
 The above examples dont change the dataset. They simply return the lines that doesnt contain NaN  
+To change the column age (i.e to remove all the lines that have a NaN), run `titanic['age'].dropna(inplace=True)`
 
 #### delete the columns that contain NaN  
 ```
@@ -342,6 +343,7 @@ The above examples dont change the dataset. They simply return the lines that do
 4         0       3    male      0      0   8.0500  Third    man        True    no   True
 ```
 The above example doesnt change the dataset. It simplies return the colums that doesnt contain NaN  
+To change it run (i.e to remove the column that contain NaN) ` titanic.dropna(axis="columns", inplace=True)`
 
 #### rename a column  
 Note: The dataset will not change. 
