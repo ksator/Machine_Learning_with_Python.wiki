@@ -346,7 +346,6 @@ The above example doesnt change the dataset. It simplies return the colums that 
 To change it run (i.e to remove the column that contain NaN) ` titanic.dropna(axis="columns", inplace=True)`
 
 #### rename a column  
-Note: The dataset will not change. 
 ```
 >>> titanic.rename(columns={"sex":"gender"}).head(5)
    survived  pclass  gender   age  sibsp  parch     fare embarked  class    who  adult_male deck  embark_town alive  alone
@@ -356,11 +355,15 @@ Note: The dataset will not change.
 3         1       1  female  35.0      1      0  53.1000        S  First  woman       False    C  Southampton   yes  False
 4         0       3    male  35.0      0      0   8.0500        S  Third    man        True  NaN  Southampton    no   True
 ```
+The above example doesnt change the dataset.  
+To change it, run `titanic.rename(columns={"sex":"gender"},inplace=True)`
+
 #### delete the line with an index equal to 0.  
 ```
 >>> titanic.drop(0)
 ```
-Note: The above example doesnt change the dataset. It simplies return the dataset without the line line with an index equal to 0. To change the dataset run `titanic = titanic.drop(0)` 
+The above example doesnt change the dataset. It simplies return the dataset without the line line with an index equal to 0.  
+To change the dataset run `titanic = titanic.drop(0)` or `titanic.drop(0, inplace=True`
 
 #### Deletes the column "age" 
 ```
