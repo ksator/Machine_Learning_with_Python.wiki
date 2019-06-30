@@ -274,6 +274,7 @@ This returns a DataFrame where all  NaN  in the age column have been replaced by
 9    14.0
 Name: age, dtype: float64
 ```
+use the fillna method to replace  NaN  with other values  
 This returns a DataFrame where all  NaN  in the age column have been replaced with the previous values 
 ```
 >>> titanic.fillna(method="pad").age.head(10)
