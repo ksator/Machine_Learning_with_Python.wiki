@@ -218,6 +218,17 @@ array([22.  , 38.  , 26.  , 35.  ,   nan, 54.  ,  2.  , 27.  , 14.  ,
 
 The method `describe` provides various statistics (average, maximum, minimum, etc.) on the data in each column  
 ```
+>>> titanic['age'].describe(include="all")
+count    714.000000
+mean      29.699118
+std       14.526497
+min        0.420000
+25%       20.125000
+50%       28.000000
+75%       38.000000
+max       80.000000
+Name: age, dtype: float64
+
 >>> titanic.describe(include="all")
           survived      pclass   sex         age       sibsp       parch        fare embarked  class  who adult_male deck  embark_town alive alone
 count   891.000000  891.000000   891  714.000000  891.000000  891.000000  891.000000      889    891  891        891  203          889   891   891
