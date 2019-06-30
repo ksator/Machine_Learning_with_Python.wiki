@@ -295,7 +295,8 @@ Note: The dataset will not change. To change it you should run `titanic['age'] =
 Name: age, dtype: float64
 ```
 use the dropna method to delete columns or rows/lines that contain NaN    
-By default, it deletes the lines that contain NaN (it returns the lines that doesnt contain NaN)  
+By default, it deletes the lines that contains NaN.  
+Note: The dataset will not change. It simplies return the lines that doesnt contain NaN  
 ```
 >>> titanic['age'].dropna().head(10)
 0     22.0
@@ -322,7 +323,9 @@ Name: age, dtype: float64
 52         1       1  female  49.0      1      0   76.7292        C   First  woman       False    D    Cherbourg   yes  False
 54         0       1    male  65.0      0      1   61.9792        C   First    man        True    B    Cherbourg    no  False
 ```
-we can also delete the columns that contain NaN
+we can also delete the columns that contain NaN  
+Note: The dataset will not change. It simplies return the colums that doesnt contain NaN  
+
 ```
 >>> titanic.dropna(axis="columns").head()
    survived  pclass     sex  sibsp  parch     fare  class    who  adult_male alive  alone
@@ -332,7 +335,8 @@ we can also delete the columns that contain NaN
 3         1       1  female      1      0  53.1000  First  woman       False   yes  False
 4         0       3    male      0      0   8.0500  Third    man        True    no   True
 ```
-rename a column
+rename a column  
+Note: The dataset will not change. 
 ```
 >>> titanic.rename(columns={"sex":"gender"}).head(5)
    survived  pclass  gender   age  sibsp  parch     fare embarked  class    who  adult_male deck  embark_town alive  alone
@@ -342,15 +346,18 @@ rename a column
 3         1       1  female  35.0      1      0  53.1000        S  First  woman       False    C  Southampton   yes  False
 4         0       3    male  35.0      0      0   8.0500        S  Third    man        True  NaN  Southampton    no   True
 ```
-
-delete the line with an index equal to 0.
+delete the line with an index equal to 0.  
+Note: The dataset will not change. It simplies return the dataset without the line line with an index equal to 0. To change the dataset you should run `titanic = titanic.drop(0)` 
 ```
 >>> titanic.drop(0)
 ```
+
 Deletes the column "age" 
+Note: The dataset will not change. It simplies return the dataset without the column "age". To change the dataset you should run `titanic = titanic.drop(columns=["age"])` 
 ```
 >>> titanic.drop(columns=["age"])
 ```
+
 see the distribution of survivors by gender and ticket type  
 the column survived uses 0s and 1s (0 means died and 1 means survived)   
 the result is an average  
