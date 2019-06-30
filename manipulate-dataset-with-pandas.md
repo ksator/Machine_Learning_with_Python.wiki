@@ -1,17 +1,16 @@
 Pandas is a python library for data manipulation
 
+import the pandas library
 ```
 >>> import pandas as pd
 ```
 ```
->>> bear_family = [
-...     [100, 5  , 20, 80],
-...     [50 , 2.5, 10, 40],
-...     [110, 6  , 22, 80]]
+>>> bear_family = [[100, 5  , 20, 80], [50 , 2.5, 10, 40], [110, 6  , 22, 80]]
 >>> bear_family
 [[100, 5, 20, 80], [50, 2.5, 10, 40], [110, 6, 22, 80]]
 >>> type(bear_family)
 <class 'list'>
+>>> 
 ```
 instanciate the DataFrame class
 ```
@@ -74,7 +73,14 @@ baby    False
 dad      True
 Name: leg, dtype: bool
 ```
-filter lines. select the bears that have a belly size of 80
+filter lines: select the bears that have a leg of 110
+```
+>>> bears_110 = bear_family_df[bear_family_df["leg"] == 110]
+>>> bears_110
+     leg  hair  tail  belly
+dad  110   6.0    22     80 
+```
+filter lines: select the bears that have a belly size of 80
 ```
 >>> mask = bear_family_df["belly"] == 80
 >>> bears_80 = bear_family_df[mask]
@@ -83,7 +89,7 @@ filter lines. select the bears that have a belly size of 80
 mom  100   5.0    20     80
 dad  110   6.0    22     80
 ```
-use the operator `~`  to select the bears that don't have a belly size of 80
+filter lines: use the operator `~`  to select the bears that don't have a belly size of 80
 ```
 >>> bear_family_df[~mask]
       leg  hair  tail  belly
