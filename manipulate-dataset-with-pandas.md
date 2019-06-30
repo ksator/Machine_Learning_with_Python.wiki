@@ -279,7 +279,8 @@ This returns a DataFrame where all  NaN  in the age column have been replaced by
 9    14.0
 Name: age, dtype: float64
 ```
-Note: The above example doesnt change the dataset. To change it run `titanic['age'] = titanic.fillna(value={'age': 0}).age` or `titanic.fillna(value={'age': 0}, inplace=True)`  
+The above example doesnt change the dataset.  
+To change it run `titanic['age'] = titanic.fillna(value={'age': 0}).age` or `titanic.fillna(value={'age': 0}, inplace=True)`  
 
 #### use the fillna method to replace  NaN  with other values  
 This returns a DataFrame where all  NaN  in the age column have been replaced with the previous values  
@@ -297,7 +298,8 @@ This returns a DataFrame where all  NaN  in the age column have been replaced wi
 9    14.0
 Name: age, dtype: float64
 ```
-Note: The above example doesnt change the dataset. To change it run `titanic['age'] = titanic.fillna(method="pad").age` or `titanic.fillna(method="pad", inplace=True)`  
+The above example doesnt change the dataset.  
+To change it run `titanic['age'] = titanic.fillna(method="pad").age` or `titanic.fillna(method="pad", inplace=True)`  
 
 #### use the dropna method to delete columns or rows/lines that contain NaN    
 By default, it deletes the lines that contains NaN.  
@@ -327,7 +329,7 @@ Name: age, dtype: float64
 52         1       1  female  49.0      1      0   76.7292        C   First  woman       False    D    Cherbourg   yes  False
 54         0       1    male  65.0      0      1   61.9792        C   First    man        True    B    Cherbourg    no  False
 ```
-Note: The above examples dont change the dataset. They simplies return the lines that doesnt contain NaN  
+The above examples dont change the dataset. They simply return the lines that doesnt contain NaN  
 
 #### delete the columns that contain NaN  
 ```
@@ -339,7 +341,7 @@ Note: The above examples dont change the dataset. They simplies return the lines
 3         1       1  female      1      0  53.1000  First  woman       False   yes  False
 4         0       3    male      0      0   8.0500  Third    man        True    no   True
 ```
-Note: The above example doesnt change the dataset. It simplies return the colums that doesnt contain NaN  
+The above example doesnt change the dataset. It simplies return the colums that doesnt contain NaN  
 
 #### rename a column  
 Note: The dataset will not change. 
@@ -362,7 +364,8 @@ Note: The above example doesnt change the dataset. It simplies return the datase
 ```
 >>> titanic.drop(columns=["age"])
 ```
-Note: The above example doesnt change the dataset. It simplies return the dataset without the column "age". To change the dataset run `titanic = titanic.drop(columns=["age"])` 
+The above example doesnt change the dataset. It simplies return the dataset without the column "age".  
+To change the dataset run `titanic = titanic.drop(columns=["age"])` 
 
 #### see the distribution of survivors by gender and ticket type  
 the column survived uses 0s and 1s (0 means died and 1 means survived)   
