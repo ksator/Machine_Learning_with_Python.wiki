@@ -30,7 +30,7 @@ alone            0
 dtype: int64
 ```
 
-Fill the missing age values by the mean value
+Fill the missing `age` values by the mean value
 ```
 >>> titanic['age'].head(20)
 0     22.0
@@ -105,7 +105,7 @@ Name: age, dtype: float64
 0
 ```
 
-Fill the missing ‘Embarked’ values by the most frequent value
+Fill the missing `embarked` values by the most frequent value
 ```
 >>> titanic['embarked'].mode()[0]
 'S'
@@ -124,7 +124,7 @@ remove some columns
 Index(['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'embarked', 'class', 'who', 'adult_male', 'deck', 'alive', 'alone'], dtype='object')
 ```
 
-one hot encode the column sex 
+one hot encode the column `sex` 
 ```
 >>> titanic['sex'].head(10) 
 0      male
@@ -150,7 +150,7 @@ Name: sex, dtype: object
 >>> titanic.columns
 Index(['survived', 'pclass', 'age', 'sibsp', 'parch', 'embarked', 'class', 'who', 'adult_male', 'deck', 'alive', 'alone', 'sex_female', 'sex_male'], dtype='object')
 ```
-columns with string (object data type)  
+find the columns with string (`object` data type)  
 ```
 >>> titanic.dtypes
 survived         int64
@@ -180,7 +180,7 @@ embarked
 who
 alive
 ```
-one hot encode all columns of object data type  
+one hot encode all columns that use `object` data type  
 ```
 >>> for col in titanic.dtypes[titanic.dtypes == 'object'].index:
 ...     titanic = pd.concat([titanic,pd.get_dummies(titanic[col], prefix=col)],axis=1)
@@ -231,7 +231,7 @@ Name: embarked_Q, dtype: uint8
 4    1
 Name: embarked_S, dtype: uint8
 ```
-The column pclass (Ticket class) uses integers. 
+The column `pclass` (Ticket class) uses integers. 
 1 = 1st = Upper  
 2 = 2nd = Middle   
 3 = 3rd = Lower  
@@ -245,7 +245,7 @@ The column pclass (Ticket class) uses integers.
 4    3
 Name: pclass, dtype: int64
 ```
-convert pclass values to strings
+here's how to convert `pclass` values to strings
 ```
 >>> titanic['pclass'] = titanic['pclass'].apply(str)
 >>> titanic['pclass'].head()
