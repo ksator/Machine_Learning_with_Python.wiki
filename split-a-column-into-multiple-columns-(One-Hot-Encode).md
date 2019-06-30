@@ -1,5 +1,5 @@
 - [OneHotEncoder (sklearn) vs LabelEncoder (sklearn)](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#onehotencoder-sklearn-vs-labelencoder-sklearn)     
-- [OneHotEncoder (sklearn)]()
+- [OneHotEncoder (sklearn)](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#onehotencoder-sklearn)  
 - [One-Hot Encoding a Feature on a Pandas Dataframe](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#one-hot-encoding-a-feature-on-a-pandas-dataframe)  
   
 ## OneHotEncoder (sklearn) vs LabelEncoder (sklearn)
