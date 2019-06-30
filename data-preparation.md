@@ -1,0 +1,152 @@
+load the titanic dataset 
+
+```
+>>> import seaborn as sns
+>>> titanic = sns.load_dataset('titanic')
+>>> titanic.columns
+Index(['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'fare', 'embarked', 'class', 'who', 'adult_male', 'deck', 'embark_town', 'alive', 'alone'], dtype='object')
+>>> titanic.shape
+(891, 15)
+```
+
+Check for missing values
+```
+>>> titanic.isnull().sum()
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+```
+
+Fill the missing age values by the mean value
+```
+>>> titanic['age'].head(20)
+0     22.0
+1     38.0
+2     26.0
+3     35.0
+4     35.0
+5      NaN
+6     54.0
+7      2.0
+8     27.0
+9     14.0
+10     4.0
+11    58.0
+12    20.0
+13    39.0
+14    14.0
+15    55.0
+16     2.0
+17     NaN
+18    31.0
+19     NaN
+Name: age, dtype: float64
+>>> titanic['age'].mean()
+29.69911764705882
+>>> titanic.fillna(value={'age': titanic['age'].mean()}).age.head(20)
+0     22.000000
+1     38.000000
+2     26.000000
+3     35.000000
+4     35.000000
+5     29.699118
+6     54.000000
+7      2.000000
+8     27.000000
+9     14.000000
+10     4.000000
+11    58.000000
+12    20.000000
+13    39.000000
+14    14.000000
+15    55.000000
+16     2.000000
+17    29.699118
+18    31.000000
+19    29.699118
+Name: age, dtype: float64
+>>> titanic['age'] = titanic.fillna(value={'age': titanic['age'].mean()}).age
+>>> titanic['age'].head(20)
+0     22.000000
+1     38.000000
+2     26.000000
+3     35.000000
+4     35.000000
+5     29.699118
+6     54.000000
+7      2.000000
+8     27.000000
+9     14.000000
+10     4.000000
+11    58.000000
+12    20.000000
+13    39.000000
+14    14.000000
+15    55.000000
+16     2.000000
+17    29.699118
+18    31.000000
+19    29.699118
+Name: age, dtype: float64
+>>> titanic['age'].isnull().sum()
+0
+```
+
+Fill the missing ‘Embarked’ values by the most frequent value
+```
+>>> titanic['embarked'].mode()[0]
+'S'
+>>> titanic['embarked'] = titanic.fillna(value={'embarked': titanic['embarked'].mode()[0]}).embarked
+>>> titanic['embarked'].isnull().sum()
+0
+```
+
+remove some columns 
+```
+>>> titanic = titanic.drop(columns=['fare'])
+>>> titanic.pop('embark_town')
+>>> titanic.shape
+(891, 13)
+>>> titanic.columns
+Index(['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'embarked', 'class', 'who', 'adult_male', 'deck', 'alive', 'alone'], dtype='object')
+```
+
+one hot encode the column sex 
+```
+>>> titanic['sex'].head(10) 
+0      male
+1    female
+2    female
+3    female
+4      male
+5      male
+6      male
+7      male
+8    female
+9    female
+Name: sex, dtype: object
+>>> import pandas as pd
+>>> pd.get_dummies(titanic['sex'], prefix='sex').head(4)
+   sex_female  sex_male
+0           0         1
+1           1         0
+2           1         0
+3           1         0
+>>> titanic = pd.concat([titanic,pd.get_dummies(titanic['sex'], prefix='sex')],axis=1)
+>>> titanic = titanic.drop(columns=['sex'])
+>>> titanic.columns
+Index(['survived', 'pclass', 'age', 'sibsp', 'parch', 'embarked', 'class', 'who', 'adult_male', 'deck', 'alive', 'alone', 'sex_female', 'sex_male'], dtype='object')
+```
