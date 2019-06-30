@@ -150,3 +150,33 @@ Name: sex, dtype: object
 >>> titanic.columns
 Index(['survived', 'pclass', 'age', 'sibsp', 'parch', 'embarked', 'class', 'who', 'adult_male', 'deck', 'alive', 'alone', 'sex_female', 'sex_male'], dtype='object')
 ```
+columns with string (object data type)  
+```
+>>> titanic.dtypes
+survived         int64
+pclass           int64
+age            float64
+sibsp            int64
+parch            int64
+embarked        object
+class         category
+who             object
+adult_male        bool
+deck          category
+alive           object
+alone             bool
+sex_female       uint8
+sex_male         uint8
+dtype: object
+>>> titanic.select_dtypes(include ='object').head(3) 
+  embarked    who alive
+0        S    man    no
+1        C  woman   yes
+2        S  woman   yes
+>>> for col in titanic.dtypes[titanic.dtypes == 'object'].index:
+...     print(col)
+... 
+embarked
+who
+alive
+```
