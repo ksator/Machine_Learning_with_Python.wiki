@@ -1,9 +1,10 @@
 Pandas is a python library for data manipulation
 
-import the pandas library
+#### import the pandas library
 ```
 >>> import pandas as pd
 ```
+#### create a list
 ```
 >>> bear_family = [[100, 5  , 20, 80], [50 , 2.5, 10, 40], [110, 6  , 22, 80]]
 >>> bear_family
@@ -12,7 +13,7 @@ import the pandas library
 <class 'list'>
 >>> 
 ```
-instanciate the DataFrame class
+#### instanciate the DataFrame class
 ```
 >>> bear_family_df = pd.DataFrame(bear_family)
 >>> type(bear_family_df)
@@ -23,7 +24,7 @@ instanciate the DataFrame class
 1   50  2.5  10  40
 2  110  6.0  22  80
 ```
-We can specify column and row names
+#### specify column and row names
 ```
 >>> bear_family_df = pd.DataFrame(bear_family, index = ['mom', 'baby', 'dad'], columns = ['leg', 'hair','tail', 'belly'])
 >>> bear_family_df
@@ -32,7 +33,7 @@ mom   100   5.0    20     80
 baby   50   2.5    10     40
 dad   110   6.0    22     80
 ```
-access the leg column of the table
+#### access the leg column of the table
 ```
 >>> bear_family_df.leg
 mom     100
@@ -47,7 +48,9 @@ Name: leg, dtype: int64
 >>> bear_family_df["leg"].values
 array([100,  50, 110])
 ```
-Let's now access dad bear by his position (2)
+#### Let's now access dad bear 
+
+by his position (2)
 ```
 >>> bear_family_df.iloc[2]
 leg      110.0
@@ -56,7 +59,7 @@ tail      22.0
 belly     80.0
 Name: dad, dtype: float64
 ```
-Let's now access dad bear by his name
+by his name
 ```
 >>> bear_family_df.loc["dad"]
 leg      110.0
@@ -65,6 +68,8 @@ tail      22.0
 belly     80.0
 Name: dad, dtype: float64
 ```
+#### filter lines 
+
 find out which bear has a leg of 110:
 ```
 >>> bear_family_df["leg"] == 110
@@ -73,14 +78,16 @@ baby    False
 dad      True
 Name: leg, dtype: bool
 ```
-filter lines: select the bears that have a leg of 110
+
+select the bears that have a leg of 110
 ```
 >>> bears_110 = bear_family_df[bear_family_df["leg"] == 110]
 >>> bears_110
      leg  hair  tail  belly
 dad  110   6.0    22     80 
 ```
-filter lines: select the bears that have a belly size of 80
+
+select the bears that have a belly size of 80
 ```
 >>> mask = bear_family_df["belly"] == 80
 >>> bears_80 = bear_family_df[mask]
@@ -89,15 +96,15 @@ filter lines: select the bears that have a belly size of 80
 mom  100   5.0    20     80
 dad  110   6.0    22     80
 ```
-filter lines: use the operator `~`  to select the bears that don't have a belly size of 80
+use the operator `~`  to select the bears that don't have a belly size of 80
 ```
 >>> bear_family_df[~mask]
       leg  hair  tail  belly
 baby   50   2.5    10     40
 
 ```
-create a new dataframe with 2 new bears  
-use the same columns as bear_family_df  
+
+#### create a new dataframe with 2 new bears. use the same columns as bear_family_df  
 ```
 >>> some_bears = pd.DataFrame([[105,4,19,80],[100,5,20,80]], columns = bear_family_df.columns) 
 >>> some_bears
@@ -105,7 +112,7 @@ use the same columns as bear_family_df
 0  105     4    19     80
 1  100     5    20     80
 ```
-assemble the two DataFrames together  
+#### assemble the two DataFrames together  
 ```
 >>> all_bears = bear_family_df.append(some_bears)
 >>> all_bears
@@ -116,8 +123,8 @@ dad   110   6.0    22     80
 0     105   4.0    19     80
 1     100   5.0    20     80
 ```
-In the DataFrame all_bears, the first bear (mom) and the last bear have exactly the same measurements  
-drop duplicates  
+#### drop duplicates  
+In the DataFrame all_bears, the first bear (mom) and the last bear have exactly the same measurements. 
 ```
 >>> all_bears = all_bears.drop_duplicates()
 >>> all_bears
@@ -127,12 +134,12 @@ baby   50   2.5    10     40
 dad   110   6.0    22     80
 0     105   4.0    19     80
 ```
-get names of columns
+#### get names of columns
 ```
 >>> bear_family_df.columns
 Index(['leg', 'hair', 'tail', 'belly'], dtype='object')
 ```
-create a new column to a DataFrame  
+#### Add a new column to a DataFrame  
 mom and baby are female, dad is male  
 ```
 >>> bear_family_df["sex"] = ["f", "f", "m"]
@@ -142,31 +149,31 @@ mom   100   5.0    20     80   f
 baby   50   2.5    10     40   f
 dad   110   6.0    22     80   m
 ```
-get the number of items  
+#### get the number of items  
 ```
 >>> len(bear_family_df)
 3
 ```
-get the distinct values for a columns
+#### get the distinct values for a columns
 ```
 >>> bear_family_df.belly.unique()
 array([80, 40])
 ```
-read a csv file with Pandas
+#### read a csv file with Pandas
 ```
 >>> import os
 >>> os.getcwd()
 '/home/ksator'
 >>> data = pd.read_csv("seaborn-data/iris.csv", sep=",")
 ```
-load the titanic dataset
+#### load the titanic dataset from seaborn
 ```
 >>> import seaborn as sns
 >>> titanic = sns.load_dataset('titanic')
 >>> type(titanic)
 <class 'pandas.core.frame.DataFrame'>
 ```
-displays the first elements of the DataFrame
+#### displays the first elements of the DataFrame
 ```
 >>> titanic.head(5)
    survived  pclass     sex   age  sibsp  parch     fare embarked  class    who  adult_male deck  embark_town alive  alone
@@ -183,7 +190,7 @@ displays the first elements of the DataFrame
 4    35.0
 Name: age, dtype: float64
 ```
-displays the latest elements of the DataFrame.
+#### displays the latest elements of the DataFrame.
 ```
 >>> titanic.tail(5)
      survived  pclass     sex   age  sibsp  parch   fare embarked   class    who  adult_male deck  embark_town alive  alone
@@ -200,8 +207,7 @@ displays the latest elements of the DataFrame.
 890    32.0
 Name: age, dtype: float64
 ```
-
-returns the unique values present in a Pandas data structure.
+#### returns the unique values present in a Pandas data structure.
 ```
 >>> titanic.age.unique()
 array([22.  , 38.  , 26.  , 35.  ,   nan, 54.  ,  2.  , 27.  , 14.  ,
@@ -215,8 +221,7 @@ array([22.  , 38.  , 26.  , 35.  ,   nan, 54.  ,  2.  , 27.  , 14.  ,
        60.  , 10.  , 64.  , 13.  , 48.  ,  0.75, 53.  , 57.  , 80.  ,
        70.  , 24.5 ,  6.  ,  0.67, 30.5 ,  0.42, 34.5 , 74.  ])
 ```
-
-The method `describe` provides various statistics (average, maximum, minimum, etc.) on the data in each column  
+#### The method `describe` provides various statistics (average, maximum, minimum, etc.)
 ```
 >>> titanic['age'].describe(include="all")
 count    714.000000
@@ -243,7 +248,7 @@ min       0.000000    1.000000   NaN    0.420000    0.000000    0.000000    0.00
 75%       1.000000    3.000000   NaN   38.000000    1.000000    0.000000   31.000000      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
 max       1.000000    3.000000   NaN   80.000000    8.000000    6.000000  512.329200      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
 ```
-NaN stands for Not a Number
+#### NaN stands for Not a Number
 ```
 >>> titanic.age.head(10)
 0    22.0
@@ -258,7 +263,7 @@ NaN stands for Not a Number
 9    14.0
 Name: age, dtype: float64
 ```
-use the fillna method to replace  NaN  with other values  
+#### use the fillna method to replace  NaN  with other values  
 This returns a DataFrame where all  NaN  in the age column have been replaced by 0.  
 ```
 >>> titanic.fillna(value={"age": 0}).age.head(10)
@@ -276,7 +281,7 @@ Name: age, dtype: float64
 ```
 Note: The above example doesnt change the dataset. To change it run `titanic['age'] = titanic.fillna(value={'age': 0}).age` or `titanic.fillna(value={'age': 0}, inplace=True)`  
 
-use the fillna method to replace  NaN  with other values  
+#### use the fillna method to replace  NaN  with other values  
 This returns a DataFrame where all  NaN  in the age column have been replaced with the previous values  
 ```
 >>> titanic.fillna(method="pad").age.head(10)
@@ -294,8 +299,7 @@ Name: age, dtype: float64
 ```
 Note: The above example doesnt change the dataset. To change it run `titanic['age'] = titanic.fillna(method="pad").age` or `titanic.fillna(method="pad", inplace=True)`  
 
-
-use the dropna method to delete columns or rows/lines that contain NaN    
+#### use the dropna method to delete columns or rows/lines that contain NaN    
 By default, it deletes the lines that contains NaN.  
 ```
 >>> titanic['age'].dropna().head(10)
@@ -325,7 +329,7 @@ Name: age, dtype: float64
 ```
 Note: The above examples dont change the dataset. They simplies return the lines that doesnt contain NaN  
 
-we can also delete the columns that contain NaN  
+#### delete the columns that contain NaN  
 ```
 >>> titanic.dropna(axis="columns").head()
    survived  pclass     sex  sibsp  parch     fare  class    who  adult_male alive  alone
@@ -337,7 +341,7 @@ we can also delete the columns that contain NaN
 ```
 Note: The above example doesnt change the dataset. It simplies return the colums that doesnt contain NaN  
 
-rename a column  
+#### rename a column  
 Note: The dataset will not change. 
 ```
 >>> titanic.rename(columns={"sex":"gender"}).head(5)
@@ -348,19 +352,19 @@ Note: The dataset will not change.
 3         1       1  female  35.0      1      0  53.1000        S  First  woman       False    C  Southampton   yes  False
 4         0       3    male  35.0      0      0   8.0500        S  Third    man        True  NaN  Southampton    no   True
 ```
-delete the line with an index equal to 0.  
+#### delete the line with an index equal to 0.  
 ```
 >>> titanic.drop(0)
 ```
 Note: The above example doesnt change the dataset. It simplies return the dataset without the line line with an index equal to 0. To change the dataset run `titanic = titanic.drop(0)` 
 
-Deletes the column "age" 
+#### Deletes the column "age" 
 ```
 >>> titanic.drop(columns=["age"])
 ```
 Note: The above example doesnt change the dataset. It simplies return the dataset without the column "age". To change the dataset run `titanic = titanic.drop(columns=["age"])` 
 
-see the distribution of survivors by gender and ticket type  
+#### see the distribution of survivors by gender and ticket type  
 the column survived uses 0s and 1s (0 means died and 1 means survived)   
 the result is an average  
 so 50% of females in third class died  
