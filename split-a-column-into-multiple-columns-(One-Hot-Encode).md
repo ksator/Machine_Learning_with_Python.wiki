@@ -1,4 +1,5 @@
 - [OneHotEncoder (sklearn) vs LabelEncoder (sklearn)](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#onehotencoder-sklearn-vs-labelencoder-sklearn)     
+- [OneHotEncoder (sklearn)]()
 - [One-Hot Encoding a Feature on a Pandas Dataframe](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#one-hot-encoding-a-feature-on-a-pandas-dataframe)  
   
 ## OneHotEncoder (sklearn) vs LabelEncoder (sklearn)
@@ -45,7 +46,8 @@ We have 3 columns (one per country) with 1s and 0s
 4       1 	  	0		0
 ```
 
-Demo 
+## OneHotEncoder (sklearn)  
+
 import the class OneHotEncoder 
 ```
 >>> from sklearn.preprocessing import OneHotEncoder
