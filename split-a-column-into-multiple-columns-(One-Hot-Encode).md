@@ -1,7 +1,7 @@
-- [OneHotEncoder vs LabelEncoder]() 
-- [One-Hot Encoding a Feature on a Pandas Dataframe]()  
- 
-## OneHotEncoder vs LabelEncoder 
+- [OneHotEncoder (sklearn) vs LabelEncoder (sklearn)](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#onehotencoder-vs-labelencoder)   
+- [One-Hot Encoding a Feature on a Pandas Dataframe](https://github.com/ksator/Machine_Learning_with_Python/wiki/split-a-column-into-multiple-columns-(One-Hot-Encode)#one-hot-encoding-a-feature-on-a-pandas-dataframe)  
+  
+## OneHotEncoder (sklearn) vs LabelEncoder (sklearn)
 
 Suppose you have a `country` feature which can takes the values Germany, France, and Spain.  
 
