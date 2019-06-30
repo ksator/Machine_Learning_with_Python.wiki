@@ -295,9 +295,20 @@ Note: The dataset will not change. To change it you should run `titanic['age'] =
 Name: age, dtype: float64
 ```
 use the dropna method to delete columns or rows/lines that contain NaN    
-By default, it deletes the lines that contain NaN  
+By default, it deletes the lines that contain NaN (it returns the lines that doesnt contain NaN)  
 ```
->>>
+>>> titanic['age'].dropna().head(10)
+0     22.0
+1     38.0
+2     26.0
+3     35.0
+4     35.0
+6     54.0
+7      2.0
+8     27.0
+9     14.0
+10     4.0
+Name: age, dtype: float64
 >>> titanic.dropna().head(10)
     survived  pclass     sex   age  sibsp  parch      fare embarked   class    who  adult_male deck  embark_town alive  alone
 1          1       1  female  38.0      1      0   71.2833        C   First  woman       False    C    Cherbourg   yes  False
