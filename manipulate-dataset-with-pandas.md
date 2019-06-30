@@ -363,7 +363,7 @@ To change it, run `titanic.rename(columns={"sex":"gender"},inplace=True)`
 >>> titanic.drop(0)
 ```
 The above example doesnt change the dataset. It simplies return the dataset without the line line with an index equal to 0.  
-To change the dataset run `titanic = titanic.drop(0)` or `titanic.drop(0, inplace=True`
+To change the dataset run `titanic = titanic.drop(0)` or `titanic.drop(0, inplace=True)`
 
 #### Deletes the column "age" 
 ```
