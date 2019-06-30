@@ -41,7 +41,7 @@ select all columns except the ones having string datatype
 1         1       1  38.0      1      0  71.2833       False  False
 2         1       3  26.0      0      0   7.9250       False   True
 ```
-select select all columns having string datatype 
+select all columns having string datatype 
 ```
 >>> df.select_dtypes(include ='object').head(3) 
       sex embarked  class    who deck  embark_town alive
@@ -49,7 +49,7 @@ select select all columns having string datatype
 1  female        C  First  woman    C    Cherbourg   yes
 2  female        S  Third  woman  NaN  Southampton   yes
 ```
-select select all columns having bool datatype   
+select all columns having bool datatype   
 ```
 >>> df.select_dtypes(include ='bool').head(3) 
    adult_male  alone
