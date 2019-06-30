@@ -231,3 +231,50 @@ Name: embarked_Q, dtype: uint8
 4    1
 Name: embarked_S, dtype: uint8
 ```
+The column pclass (Ticket class) uses integers. 
+1 = 1st = Upper  
+2 = 2nd = Middle   
+3 = 3rd = Lower  
+
+```
+>>> titanic['pclass'].head()
+0    3
+1    1
+2    3
+3    1
+4    3
+Name: pclass, dtype: int64
+```
+convert pclass values to strings
+```
+>>> titanic['pclass'] = titanic['pclass'].apply(str)
+>>> titanic['pclass'].head()
+0    3
+1    1
+2    3
+3    1
+4    3
+Name: pclass, dtype: object 
+>>> titanic.dtypes
+survived         int64
+pclass          object
+age            float64
+sibsp            int64
+parch            int64
+class         category
+adult_male        bool
+deck          category
+alone             bool
+sex_female       uint8
+sex_male         uint8
+embarked_C       uint8
+embarked_Q       uint8
+embarked_S       uint8
+who_child        uint8
+who_man          uint8
+who_woman        uint8
+alive_no         uint8
+alive_yes        uint8
+dtype: object
+```
+
