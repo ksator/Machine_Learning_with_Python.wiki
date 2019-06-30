@@ -180,3 +180,54 @@ embarked
 who
 alive
 ```
+one hot encode all columns of object data type  
+```
+>>> for col in titanic.dtypes[titanic.dtypes == 'object'].index:
+...     titanic = pd.concat([titanic,pd.get_dummies(titanic[col], prefix=col)],axis=1)
+...     titanic = titanic.drop(columns=[col])
+... 
+>>> titanic.columns
+Index(['survived', 'pclass', 'age', 'sibsp', 'parch', 'class', 'adult_male', 'deck', 'alone', 'sex_female', 'sex_male', 'embarked_C', 'embarked_Q', 'embarked_S', 'who_child', 'who_man', 'who_woman', 'alive_no', 'alive_yes'], dtype='object')
+>>> titanic.dtypes
+survived         int64
+pclass           int64
+age            float64
+sibsp            int64
+parch            int64
+class         category
+adult_male        bool
+deck          category
+alone             bool
+sex_female       uint8
+sex_male         uint8
+embarked_C       uint8
+embarked_Q       uint8
+embarked_S       uint8
+who_child        uint8
+who_man          uint8
+who_woman        uint8
+alive_no         uint8
+alive_yes        uint8
+dtype: object
+>>> titanic['embarked_C'].head()
+0    0
+1    1
+2    0
+3    0
+4    0
+Name: embarked_C, dtype: uint8
+>>> titanic['embarked_Q'].head()
+0    0
+1    0
+2    0
+3    0
+4    0
+Name: embarked_Q, dtype: uint8
+>>> titanic['embarked_S'].head()
+0    1
+1    0
+2    1
+3    1
+4    1
+Name: embarked_S, dtype: uint8
+```
