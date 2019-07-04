@@ -12,6 +12,7 @@
 - [How to Detect Overfitting](#how-to-detect-overfitting)  
 - [k-Fold Cross-Validation and overfitting](#k-fold-cross-validation-and-overfitting)  
 - [How to Prevent Overfitting](#how-to-prevent-overfitting)  
+- [Hyperparameters vs standard parameters](#hyperparameters-vs-standard-parameters)
 
 ## machine learning introduction
 
@@ -162,3 +163,19 @@ The python library `scikit-learn` provides a `feature selection` module which he
 Examples:  
 - The class `VarianceThreshold` removes the features with low variance. It removes the features with a variance lower than a configurable threshold.  
 - The class `RFE` (Recursive Feature Elimination) recursively removes features. It selects features by recursively considering smaller and smaller sets of features. It first trains the classifier on the initial set of features. it trains a classifier multiple times using smaller and smaller features set. After each training, the importance of the features is calculated and the least important feature is eliminated from current set of features. That procedure is recursively repeated until the desired number of features to select is eventually reached. RFE is able to find out the combination of features that contribute to the prediction. You just need to import RFE from sklearn.feature_selection and indicate the number of features to select and which classifier model to use.  
+
+## hyperparameters vs standard parameters  
+
+In machine learning, we use the term hyperparameters to distinguish them from standard parameters.  
+
+Parameters are learned from the data. The values of parameters are derived via training.  
+
+Hyperparameters are not learned from the regular training process.  
+They are set before the training process begins. 
+They define higher-level properties of the model. 
+Examples of hyperparameters: Number of clusters in a k-means clustering  
+
+Then, the parameters are learned/estimated from the data through the training 
+
+
+
