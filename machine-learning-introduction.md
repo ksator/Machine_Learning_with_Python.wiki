@@ -173,7 +173,7 @@ Parameters are learned from the data. The values of parameters are derived via t
 Hyperparameters are not learned from the regular training process.  
 They are set before the training process begins. 
 They define higher-level properties of the model. 
-Examples of hyperparameters: Number of clusters in a k-means clustering  
+Examples of hyperparameters: Number of clusters in a k-means clustering (i.e the value of k)  
 
 Then, the parameters are learned/estimated from the data through the training 
 
